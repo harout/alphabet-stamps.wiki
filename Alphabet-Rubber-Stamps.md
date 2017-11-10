@@ -15,3 +15,5 @@ I was unable to find rubber stamps of the letters of the Armenian alphabet. This
 7. Follow the instructions for poring/degassing and pour the rubber into the molds.
 
 8. Remove the rubber from the molds and glue them to wood blocks or the like. 
+
+9. Sand and finish the wood blocks if you haven't already done so to avoid splinters and to provide a wipeable surface.
