@@ -10,7 +10,7 @@ I was unable to find rubber stamps of the letters of the Armenian alphabet. This
 
 5. Apply a mold release. I have been using a spray can (https://www.smooth-on.com/products/universal-mold-release/).
 
-6. Mix together a polyurethane mold making rubber. I have been using https://www.smooth-on.com/product-line/simpact-series/. The important thing here is to avoid using silicone rubber unless you have something that will allow you to adhere the silicon rubber to a block or handle for stamping.
+6. Mix together a polyurethane mold making rubber. I have been using https://www.smooth-on.com/product-line/simpact-series/. The important thing here is to avoid using silicone rubber unless you have something that will allow you to adhere the silicon rubber to a block or handle for stamping. It takes about 200ml of fluid to fill the molds.
 
 7. Follow the instructions for poring/degassing and pour the rubber into the molds.
 
