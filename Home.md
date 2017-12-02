@@ -1,6 +1,6 @@
 I was unable to find rubber stamps of the letters of the Armenian alphabet. This project is how I went about making my own. 
 
-1. Create molds for each letter. This project accomplishes this using a shell script and OpenSCAD. OpenSCAD is CAD software well suited for programatic design and usage. The OpenSCAD script generates a mold for a single letter at a time. The actual letter for the mold to be generated is passed in by the shell script. You can use any compatible font you would like. I wanted these stamps to help children learn the alphabet, so I used this font which is script like instead of the printed form of the letters: https://www.rosettatype.com/Arek#armenian
+1. Create molds for each letter. This project accomplishes this using a shell script and OpenSCAD. OpenSCAD is CAD software well suited for programatic design and usage. The OpenSCAD script generates a mold for a single letter at a time. The actual letter for the mold to be generated is passed in by the shell script. You can use any compatible font you would like. I wanted these stamps to help children learn the alphabet, so I used this font which is script-like instead of the printed form of the letters: https://www.rosettatype.com/Arek#armenian
 
 2. Slice the STL files created in the previous step to prepare them for 3D printing. If you have CNC capabilities you should probably just CNC rubber for the stamp directly. 
 
