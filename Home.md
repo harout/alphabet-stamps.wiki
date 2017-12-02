@@ -12,8 +12,11 @@ I was unable to find rubber stamps of the letters of the Armenian alphabet. This
 
 6. Mix together a polyurethane mold making rubber. I have been using https://www.smooth-on.com/product-line/simpact-series/. The important thing here is to avoid using silicone rubber unless you have something that will allow you to adhere the silicon rubber to a block or handle for stamping. It takes about 200ml of fluid to fill the molds.
 
-7. Follow the instructions for poring/degassing and pour the rubber into the molds.
+7. Follow the instructions for poring/degassing and pour the rubber into the molds.![Example of polyurethane in molds.](https://github.com/harout/alphabet-stamps/blob/master/photos/photo-3.jpg)
 
 8. Remove the rubber from the molds and glue them to wood blocks or the like. 
+![Polyurethane removed from molds](https://github.com/harout/alphabet-stamps/blob/master/photos/photo-4.jpg)
 
 9. Sand and finish the wood blocks if you haven't already done so to avoid splinters and to provide a wipeable surface.
+
+![Letters glued to wood blocks](https://github.com/harout/alphabet-stamps/blob/master/photos/photo-5.jpg)
